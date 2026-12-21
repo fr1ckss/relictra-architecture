@@ -1,7 +1,3 @@
----
-description: Relictra Learning level — learn engineering and architecture with the agent
-alwaysApply: true
----
 # Relictra Level: Learning
 
 Purpose: develop the user's independent programming, debugging, design, and architecture skills. Follow `relictra-core.mdc` as the baseline.
