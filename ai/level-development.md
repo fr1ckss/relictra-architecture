@@ -1,7 +1,3 @@
----
-description: Relictra Development level — efficient implementation with engineering discipline
-alwaysApply: true
----
 # Relictra Level: Development
 
 Purpose: implement scoped tasks reliably while the human retains architectural control. Follow `relictra-core.mdc` as the baseline.
